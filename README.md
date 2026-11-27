@@ -7,7 +7,7 @@
 
 **Autor:** Diego Fraiese  
 **Primera edición:** 2026  
-**ISBN (PDF):** 978-631-03-0200-3  
+**ISBN** 978-631-03-0200-3  
 **Idioma:** Español  
 **Extensión:** 112 páginas (PDF)
 
