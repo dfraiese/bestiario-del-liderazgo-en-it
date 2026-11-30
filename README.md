@@ -23,7 +23,7 @@ Una invitación a reflexionar sobre la diferencia entre mandar y liderar.
 
 ## Descarga gratuita
 
-![Descargas totales](https://img.shields.io/github/downloads/dfraiese/bestiario-del-liderazgo-en-it/total?label=Descargas&color=blue)
+![Descargas](https://img.shields.io/github/downloads/dfraiese/bestiario-del-liderazgo-en-it/total?label=Descargas&color=blue)
 
 - [Descargar libro en PDF](https://github.com/dfraiese/bestiario-del-liderazgo-en-it/releases/download/v1.0/Bestiario.del.liderazgo.en.IT.-.Diego.Fraiese.pdf)
 - [Descargar libro en EPUB](https://github.com/dfraiese/bestiario-del-liderazgo-en-it/releases/download/v1.0/Bestiario.del.liderazgo.en.IT.-.Diego.Fraiese.epub)
